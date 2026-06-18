@@ -7,7 +7,7 @@ pipeline{
 	stages{
 		stage('Checkout'){
 			steps{
-				git branch:'main', url:'https://github.com/SomeesvaarV/MavenSelenium.git' 
+				git branch:'main', url:'https://github.com/SomeesvaarV/MavneSelenium.git' 
 			}
 		}
 		stage('Build'){
