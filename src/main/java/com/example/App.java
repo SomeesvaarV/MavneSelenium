@@ -17,7 +17,7 @@ public class App
         options.addArguments("--no-sandbox");
         options.addArguments("--disable-dev-shm-usage");
         options.addArguments("--remote-allow-origins=*");
-        options.addArguments("--headless");
+        options.addArguments("--headless=new");
         
         WebDriver driver = new ChromeDriver(options);
         driver.get("https://practicetestautomation.com/practice-test-login/");
